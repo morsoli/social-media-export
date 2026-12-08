@@ -1,86 +1,244 @@
-<p align="center"><img src="assets/logo.png" width="112" alt="SocialExport"></p>
-<h1 align="center">SocialExport – Social Media Exporter</h1>
-<p align="center">Export Social Data. Preserve Web Content.</p>
-<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a></p>
-<p align="center"><a href="#download">Downloads</a> · <a href="guide/GUIDE.md">Installation guide</a> · <a href="https://socialexport.app/en">Official website</a></p>
+<p align="center">
+  <a href="https://socialexport.app/en"><img src="docs/assets/readme/logo.png" width="88" height="88" alt="SocialExport"></a>
+</p>
 
-Analyze posts and comments in a spreadsheet, save public webpages as Markdown, or keep an AI conversation for later. SocialExport extracts the content in your browser and lets you choose where the result goes.
+<h1 align="center">SocialExport</h1>
 
-[![SocialExport output examples: CSV and Markdown](assets/export-examples-en.webp)](https://socialexport.app/)
+<p align="center"><strong>Export Social Data. Preserve Web Content.</strong></p>
+<p align="center">Collect data and media from 20 social platforms, archive chats from 12 AI clients, and clip web pages or online docs.<br>Download locally as CSV, Markdown, or original media, or sync straight to Feishu, Notion, and Obsidian.</p>
 
-## What you can export
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/socialexport/bnboaealgpnnlimhgfbklbabbppefkea">Add to Chrome</a> &nbsp;·&nbsp;
+  <a href="https://microsoftedge.microsoft.com/addons/detail/akejopapfblpjpnmmpbjbnppliecpahh">Add to Edge</a> &nbsp;·&nbsp;
+  <a href="https://addons.mozilla.org/firefox/addon/socialexport/">Add to Firefox</a>
+</p>
 
-### Social media data
+<p align="center">
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.zh-TW.md">繁體中文</a> ·
+  <strong>English</strong> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.fr.md">Français</a> ·
+  <a href="README.de.md">Deutsch</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.pt.md">Português</a>
+</p>
 
-Export posts, comments, and creator records as Excel-compatible UTF-8 CSV, or send them to Feishu/Lark Base or a Notion database after configuration.
+<p align="center"><a href="https://socialexport.app/en">Website</a> · <a href="#start">Quick Start</a> · <a href="#social">Platforms</a> · <a href="#examples">Sample Exports</a> · <a href="https://socialexport.app/en/guides/getting-started">Install Guide</a></p>
 
-#### Five collection dimensions
+[![SocialExport browser extension workspace showing Social Data, AI Chats, and Web Pages navigation, 20 supported platforms, and Export Locally, Notion, and Feishu actions](docs/assets/readme/extension-hero-en.png)](https://socialexport.app/en)
 
-1. **Post media**. Available video (MP4) and audio (MP3) files, original images, covers, Live Photo clips and background music. Image collections can be downloaded as a ZIP.
+## What you can do
 
-2. **Post data**. Post ID, platform, type, title, body, available OCR text, link, author name, ID, handle, profile, bio and follower count, collection, hashtags, and publish, update and capture dates. Metrics can include plays, likes, saves, comments and shares. Media columns can include cover, image, Live Photo, video and music URLs, plus duration and IP region where available.
+| Goal | How it works | What you get |
+| :--- | :--- | :--- |
+| Research topics & review hits | Collect post data, creator profiles, or creator post lists | Clean CSV spreadsheets, Feishu Base tables, or Notion databases ready to filter and sort |
+| Save watermark-free media | Download videos, audio, original images, covers, or live photos | High-res local media files or bundled image ZIPs |
+| Mine comments for insights | Export comments along with nested replies | Comment tables with text, authors, likes, and parent-reply links intact |
+| Build creator / competitor lists | Collect creator profiles alongside full profile post lists | Account-level tables ready for side-by-side comparison |
+| Keep useful AI chats | Capture active AI conversations or paste share links | Markdown notes preserving code blocks, math formulas, and thinking steps |
+| Clip articles before links break | Extract public web pages, online docs, or pasted Markdown | Clean Markdown files or notes saved directly to your knowledge base |
 
-3. **Post comments**. Comment ID and text, author name, ID, handle and profile link, comment and capture times, likes, reply count, IP region and attached image URLs, and source post ID, title and URL. Available replies include their level, parent comment ID and reply target.
+Extraction and local export run right in your browser, with no SocialExport account required. If a platform page requires sign-in to view, sign in on that site in your browser first; before syncing to Feishu, Notion, or Obsidian, connect your workspace in extension settings.
 
-4. **Creator profiles**. Creator ID, display name, handle, profile link, bio, verification, avatar link, gender, IP region and capture time, plus available follower, following, post and total interaction counts.
-
-5. **Creator posts**. Post rows from supported profiles or collections, using the post-data fields above. Compare titles, URLs, publishing dates, collections, engagement and available media across a creator’s work.
-
-Available fields and media vary by platform and page type. Media downloads as files; structured data can be exported as CSV.
-
-### Public web content
-
-Save public webpages and posts as editable Markdown or as a ZIP with available images. Clipping preserves readable headings, links, lists, tables, code blocks, and formulas when the page exposes them. It works with readable web articles, social posts, and supported document pages.
-
-### Export AI conversations
-
-Export a readable conversation as Markdown or a ZIP, or copy the Markdown. Open the conversation or a readable share link on its original service. If access requires sign-in, sign in there first. Only content available to the browser can be exported.
-
-| | | | |
-| --- | --- | --- | --- |
-| <img src="assets/ai-clients/chatgpt.webp" width="22" height="22" alt=""> ChatGPT | <img src="assets/ai-clients/claude.webp" width="22" height="22" alt=""> Claude | <img src="assets/ai-clients/gemini.webp" width="22" height="22" alt=""> Gemini | <img src="assets/ai-clients/aistudio.webp" width="22" height="22" alt=""> Google AI Studio |
-| <img src="assets/ai-clients/deepseek.webp" width="22" height="22" alt=""> DeepSeek | <img src="assets/ai-clients/kimi.webp" width="22" height="22" alt=""> Kimi | <img src="assets/ai-clients/doubao.webp" width="22" height="22" alt=""> Doubao | <img src="assets/ai-clients/yuanbao.webp" width="22" height="22" alt=""> Tencent Yuanbao |
-| <img src="assets/ai-clients/qwen.webp" width="22" height="22" alt=""> Qwen | <img src="assets/ai-clients/zhipu.webp" width="22" height="22" alt=""> Zhipu (ChatGLM) | <img src="assets/ai-clients/grok.webp" width="22" height="22" alt=""> Grok | <img src="assets/ai-clients/perplexity.webp" width="22" height="22" alt=""> Perplexity |
+<a id="destinations"></a>
 
 ## Export destinations
 
-Download CSV for social data, Markdown or ZIP for clipped content and AI conversations, and the original media where available. Configure Feishu/Lark or Notion to save social data to a Base table or database, and clips or conversations to Docs or pages.
+Keep a copy on your machine, or send the same data straight into the spreadsheets and note apps you already use.
 
-Save clips and AI conversations to an Obsidian vault. URI mode opens a Markdown note in Obsidian. To save supported images into the vault as well, configure the Obsidian Local REST API and enable image syncing.
+| Destination | Social content | Web pages, docs, AI chats | Setup |
+| :---: | :--- | :--- | :--- |
+| <img src="docs/assets/readme/markdown.svg" width="24" alt="Local Files"><br>**Local Files** | UTF-8 BOM `.csv` (opens cleanly in Excel); watermark-free `.mp4`, `.mp3`, original images, or image ZIPs | Single `.md` file, or a Markdown ZIP bundling inline images | [Local Markdown](https://socialexport.app/en/guides/save-webpage-as-markdown) · [Open CSV in Excel](https://socialexport.app/en/guides/open-csv-in-excel) |
+| <img src="docs/assets/readme/feishu.webp" width="24" height="24" alt="Feishu"><br>**Feishu** | Feishu Base: structured tables for posts, comments, and creators | Feishu Docs: preserves headings, lists, code blocks, and layout | [Feishu Setup](https://socialexport.app/en/guides/feishu-setup) |
+| <img src="docs/assets/readme/notion.svg" width="24" height="24" alt="Notion"><br>**Notion** | Notion Databases: writes rows directly to your chosen database | Notion Pages: saves articles and chats as standalone pages | [Notion Setup](https://socialexport.app/en/guides/notion-setup) |
+| <img src="docs/assets/readme/obsidian.svg" width="24" height="24" alt="Obsidian"><br>**Obsidian** | Export social tables as CSV first, then organize them in your vault as needed | Saves Markdown directly to your vault and folder via Obsidian URI | [Obsidian Setup](https://socialexport.app/en/guides/obsidian-setup) |
 
-## Platforms and compatibility
+Choosing a local format: pick CSV for spreadsheet analysis and Markdown for reading or editing; videos, audio, and original images download as media files. For image-heavy articles, use Markdown ZIP to archive the text and images together.
 
-Check the [platform directory](https://socialexport.app/en/platforms) for the 20 social platforms covered in v0.1.1. Features, fields, replies, and media vary by page and platform.
+<a id="social"></a>
 
-| | | | |
-| --- | --- | --- | --- |
-| <img src="assets/platforms/xiaohongshu.webp" width="20" height="20" alt=""> RED (Xiaohongshu) | <img src="assets/platforms/douyin.webp" width="20" height="20" alt=""> Douyin | <img src="assets/platforms/kuaishou.webp" width="20" height="20" alt=""> Kuaishou | <img src="assets/platforms/bilibili.webp" width="20" height="20" alt=""> Bilibili |
-| <img src="assets/platforms/weibo.webp" width="20" height="20" alt=""> Weibo | <img src="assets/platforms/zhihu.webp" width="20" height="20" alt=""> Zhihu | <img src="assets/platforms/douban.webp" width="20" height="20" alt=""> Douban | <img src="assets/platforms/okjike.webp" width="20" height="20" alt=""> Jike |
-| <img src="assets/platforms/xiaoyuzhou.webp" width="20" height="20" alt=""> Xiaoyuzhou | <img src="assets/platforms/x.webp" width="20" height="20" alt=""> X (Twitter) | <img src="assets/platforms/youtube.webp" width="20" height="20" alt=""> YouTube | <img src="assets/platforms/instagram.webp" width="20" height="20" alt=""> Instagram |
-| <img src="assets/platforms/tiktok.webp" width="20" height="20" alt=""> TikTok | <img src="assets/platforms/pinterest.webp" width="20" height="20" alt=""> Pinterest | <img src="assets/platforms/reddit.webp" width="20" height="20" alt=""> Reddit | <img src="assets/platforms/bluesky.webp" width="20" height="20" alt=""> Bluesky |
-| <img src="assets/platforms/threads.webp" width="20" height="20" alt=""> Threads | <img src="assets/platforms/facebook.webp" width="20" height="20" alt=""> Facebook | <img src="assets/platforms/linkedin.webp" width="20" height="20" alt=""> LinkedIn | <img src="assets/platforms/substack.webp" width="20" height="20" alt=""> Substack |
+## 20 social platforms, 5 data dimensions
 
-## Use cases
+Covers short video, visual communities, long-form social feeds, and podcasts. Click any platform below to see supported page types, export fields, and instructions.
 
-- **Social media managers and creators** — Track content performance and review audience feedback.
-- **Researchers and data analysts** — Collect posts, comments, and creator activity for spreadsheet analysis.
-- **Knowledge management** — Preserve useful articles, posts, and media in local files, Feishu/Lark, or Notion.
+<table>
+  <tr>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/xiaohongshu"><img src="docs/assets/readme/xiaohongshu.webp" width="28" height="28" alt="Rednote"><br>Rednote</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/douyin"><img src="docs/assets/readme/douyin.webp" width="28" height="28" alt="Douyin"><br>Douyin</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/kuaishou"><img src="docs/assets/readme/kuaishou.webp" width="28" height="28" alt="Kuaishou"><br>Kuaishou</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/bilibili"><img src="docs/assets/readme/bilibili.webp" width="28" height="28" alt="Bilibili"><br>Bilibili</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/weibo"><img src="docs/assets/readme/weibo.webp" width="28" height="28" alt="Weibo"><br>Weibo</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/zhihu"><img src="docs/assets/readme/zhihu.webp" width="28" height="28" alt="Zhihu"><br>Zhihu</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/douban"><img src="docs/assets/readme/douban.webp" width="28" height="28" alt="Douban"><br>Douban</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/jike"><img src="docs/assets/readme/okjike.svg" width="28" height="28" alt="Jike"><br>Jike</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/xiaoyuzhou"><img src="docs/assets/readme/xiaoyuzhou.webp" width="28" height="28" alt="Xiaoyuzhou"><br>Xiaoyuzhou</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/youtube"><img src="docs/assets/readme/youtube.webp" width="28" height="28" alt="YouTube"><br>YouTube</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/twitter"><img src="docs/assets/readme/x.webp" width="28" height="28" alt="Twitter (X)"><br>Twitter (X)</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/tiktok"><img src="docs/assets/readme/tiktok.webp" width="28" height="28" alt="TikTok"><br>TikTok</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/instagram"><img src="docs/assets/readme/instagram.webp" width="28" height="28" alt="Instagram"><br>Instagram</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/pinterest"><img src="docs/assets/readme/pinterest.webp" width="28" height="28" alt="Pinterest"><br>Pinterest</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/reddit"><img src="docs/assets/readme/reddit.webp" width="28" height="28" alt="Reddit"><br>Reddit</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/threads"><img src="docs/assets/readme/threads.webp" width="28" height="28" alt="Threads"><br>Threads</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/facebook"><img src="docs/assets/readme/facebook.webp" width="28" height="28" alt="Facebook"><br>Facebook</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/linkedin"><img src="docs/assets/readme/linkedin.webp" width="28" height="28" alt="LinkedIn"><br>LinkedIn</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/bluesky"><img src="docs/assets/readme/bluesky.webp" width="28" height="28" alt="Bluesky"><br>Bluesky</a></td>
+    <td align="center" width="180"><a href="https://socialexport.app/en/platforms/substack"><img src="docs/assets/readme/substack.svg" width="28" height="28" alt="Substack"><br>Substack</a></td>
+  </tr>
+</table>
 
-## Privacy and access
+Available collection dimensions vary by platform and page structure. Check the options shown in the extension workspace for the page you have open.
 
-Extraction and local exports run in the browser without a SocialExport account. Sending content to Feishu/Lark or Notion uses the destination you configure. Respect source-site access requirements, platform rules, copyright, and privacy.
+| Dimension | What gets exported | Common uses |
+| :--- | :--- | :--- |
+| **Media** | Watermark-free video, audio, original images, and covers; live-photo clips and background music where provided | Save high-res assets and build local reference folders |
+| **Post Data** | Post ID, title, body text, author, URL, publish date, and platform engagement metrics | Plan topics, filter top-performing posts, and track results |
+| **Comments** | Comment text, author, timestamp, likes, nested reply threads, and comment images | Collect user pain points, common questions, and real feedback |
+| **Creator** | Display name, handle, profile URL, bio, verification, and follower, following, and post counts | Build creator or competitor lists and compare accounts side by side |
+| **Creator Works** | Batch post lists from supported profiles or collections, using the full Post Data schema | Audit a creator's topics, posting cadence, and engagement trends |
 
-<a id="download"></a>
+**Social post clipping**: long social posts (such as Rednote notes, Zhihu answers, X threads, and Substack essays) can also be clipped as Markdown articles with source links intact for later reading.
 
-## Downloads
+Schemas adapt to each platform instead of forcing every site into one rigid template. Bilibili keeps coins and danmaku, Douban includes ratings, and Xiaoyuzhou maps creator profiles to podcast details.
 
-The latest release provides four ZIPs for eight desktop browsers. Chrome and Edge load unpacked extensions, and the five other Chromium browsers share a package where their browser version supports unpacked Manifest V3. Firefox uses an unsigned temporary add-on that must be loaded again after restarting.
+<a id="ai"></a>
 
-| Browser | ZIP |
-| --- | --- |
-| Chrome | [ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-chrome.zip) |
-| Microsoft Edge | [ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-edge.zip) |
-| Firefox | [ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-firefox.zip) |
-| 360 Extreme, Quark, 360 Secure, Liebao and QQ Browser | [ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-chromium.zip) |
+## Archive chats from 12 AI platforms
 
-**[Explore SocialExport on the official website](https://socialexport.app/)**
+Capture the active conversation open in your browser or paste a share link to turn answers, code snippets, and reasoning into searchable notes.
+
+<table>
+  <tr>
+    <td align="center" width="180"><a href="https://chatgpt.com"><img src="docs/assets/readme/chatgpt.webp" width="28" height="28" alt="ChatGPT"><br>ChatGPT</a></td>
+    <td align="center" width="180"><a href="https://claude.ai"><img src="docs/assets/readme/claude.webp" width="28" height="28" alt="Claude"><br>Claude</a></td>
+    <td align="center" width="180"><a href="https://gemini.google.com"><img src="docs/assets/readme/gemini.webp" width="28" height="28" alt="Gemini"><br>Gemini</a></td>
+    <td align="center" width="180"><a href="https://aistudio.google.com"><img src="docs/assets/readme/aistudio.webp" width="28" height="28" alt="Google AI Studio"><br>Google AI Studio</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><a href="https://chat.deepseek.com"><img src="docs/assets/readme/deepseek.webp" width="28" height="28" alt="DeepSeek"><br>DeepSeek</a></td>
+    <td align="center" width="180"><a href="https://www.kimi.com"><img src="docs/assets/readme/kimi.webp" width="28" height="28" alt="Kimi"><br>Kimi</a></td>
+    <td align="center" width="180"><a href="https://www.doubao.com/chat/"><img src="docs/assets/readme/doubao.webp" width="28" height="28" alt="Doubao"><br>Doubao</a></td>
+    <td align="center" width="180"><a href="https://yuanbao.tencent.com"><img src="docs/assets/readme/yuanbao.webp" width="28" height="28" alt="Tencent Yuanbao"><br>Tencent Yuanbao</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="180"><a href="https://chat.qwen.ai/"><img src="docs/assets/readme/qwen.webp" width="28" height="28" alt="Qwen"><br>Qwen</a></td>
+    <td align="center" width="180"><a href="https://chatglm.cn/"><img src="docs/assets/readme/zhipu.webp" width="28" height="28" alt="Zhipu (ChatGLM)"><br>Zhipu (ChatGLM)</a></td>
+    <td align="center" width="180"><a href="https://grok.com"><img src="docs/assets/readme/grok.webp" width="28" height="28" alt="Grok"><br>Grok</a></td>
+    <td align="center" width="180"><a href="https://www.perplexity.ai"><img src="docs/assets/readme/perplexity.webp" width="28" height="28" alt="Perplexity"><br>Perplexity</a></td>
+  </tr>
+</table>
+
+- **Structure preserved**: keeps speaker roles, headings, lists, tables, links, fenced code blocks, and LaTeX math formulas.
+- **Optional reasoning blocks**: choose whether to include thinking sections from models such as DeepSeek, Claude, ChatGPT, and Gemini.
+- **Sync anywhere**: copy Markdown in one click, download `.md` or ZIP, or export straight to Notion, Feishu, and Obsidian.
+
+For private conversations, sign in to the AI platform in your browser first. SocialExport only reads content visible in your current browser session.
+
+## Web clipping
+
+When you find a long article or online doc worth keeping, save the content itself instead of a link that might break later. SocialExport converts public web pages and online docs into clean Markdown, and also lets you paste Markdown to preview and export.
+
+| Source | Output |
+| :--- | :--- |
+| Public web pages (blogs, news, articles) | Extracts body copy with headings, links, lists, tables, code blocks, and math formulas |
+| Public online docs (such as Feishu Docx / Wiki) | Converts to editable content ready to export locally or to another knowledge base |
+| Pasted Markdown | Preview and tweak in the extension workspace, then export to local files, Notion, Feishu, or Obsidian |
+
+[Read the web clipping guide](https://socialexport.app/en/guides/save-webpage-as-markdown)
+
+<a id="examples"></a>
+
+## What exported tables look like
+
+The tables below illustrate the column layout using placeholder accounts, copy, and numbers. Only core columns are shown here for readability; actual columns depend on the platform and page type.
+
+### Post Data
+
+| Title | Type | Author | Published | Likes | Collects | Comments |
+| :--- | :---: | :--- | :---: | ---: | ---: | ---: |
+| Sample Post A: Topic Research Workflow | Image | Sample Creator A | 2026-12-01 | 128 | 64 | 12 |
+| Sample Post B: Reading Archive Setup | Image | Sample Creator A | 2026-12-03 | 96 | 42 | 8 |
+| Sample Video C: Note-Taking Pipeline | Video | Sample Creator B | 2026-12-05 | 240 | 88 | 23 |
+
+Alongside engagement metrics, post tables also include post ID, source URL, body text, author profile URL, hashtags, media links, and capture timestamp so you can always trace back to the original post.
+
+### Comments
+
+| Level | Comment | Author | Parent Comment ID | Post ID | Likes |
+| :---: | :--- | :--- | :--- | :--- | ---: |
+| Top-level | Sample: Could you share the spreadsheet template? | Sample User A | - | post_demo_01 | 16 |
+| Reply | Sample: The template link is at the bottom of the post. | Sample Creator A | comment_demo_01 | post_demo_01 | 5 |
+
+Where supported by the platform, exports also include comment ID, reply target, timestamp, region, attached images, and source URL. See the [comment export guide](https://socialexport.app/en/guides/export-comments) for details.
+
+### Creator Profile
+
+| Name | Handle | Followers | Following | Posts | Captured |
+| :--- | :--- | ---: | ---: | ---: | :---: |
+| Sample Creator A | demo_creator_a | 3,200 | 180 | 42 | 2026-12-08 |
+| Sample Creator B | demo_creator_b | 8,600 | 95 | 76 | 2026-12-08 |
+
+**Creator Works** outputs a separate post table with one row per post using the Post Data columns, keeping account metadata and individual post records cleanly separated.
+
+### Platform-specific fields
+
+| Platform | Example fields |
+| :--- | :--- |
+| Rednote | Rednote ID, collects, hashtags, live-photo links |
+| Bilibili | Category, coins, danmaku, views, total uploads |
+| Douban | Douban rating, rating count, cast / publishing details |
+| Reddit | Upvote ratio, post karma, comment karma |
+| Xiaoyuzhou | Podcast title, audio URL, subscribers, episodes, hosts |
+
+> Available entry points, fields, reply depth, and media files vary by platform and page type. Refer to the active options in the extension and the [platform directory](https://socialexport.app/en/platforms).
+
+<a id="start"></a>
+
+## Get started in 3 steps
+
+1. **Install the extension**: get SocialExport from the [Chrome Web Store](https://chromewebstore.google.com/detail/socialexport/bnboaealgpnnlimhgfbklbabbppefkea), [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/akejopapfblpjpnmmpbjbnppliecpahh), or [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/socialexport/), and pin it to your browser toolbar.
+2. **Open the page you want to save**: navigate to a post, creator profile, AI chat, or article, open SocialExport, and pick **Social Data**, **AI Chats**, or **Web Pages** to start collecting.
+3. **Preview and export**: try **Export Locally** first to inspect the output. When you want to sync to a knowledge base, connect [Feishu](https://socialexport.app/en/guides/feishu-setup), [Notion](https://socialexport.app/en/guides/notion-setup), or [Obsidian](https://socialexport.app/en/guides/obsidian-setup) in Settings.
+
+<details>
+<summary><strong>Need an offline package, or using another Chromium browser?</strong></summary>
+
+Download offline ZIP packages from [GitHub Releases](https://github.com/morsoli/social-media-export/releases/latest):
+
+| Browser | Package |
+| :--- | :--- |
+| Chrome | [Chrome ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-chrome.zip) |
+| Microsoft Edge | [Edge ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-edge.zip) |
+| Firefox | [Firefox ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-firefox.zip) |
+| Brave, Arc, Vivaldi, Opera, and other Chromium browsers | [Chromium ZIP](https://github.com/morsoli/social-media-export/releases/latest/download/social-export-chromium.zip) |
+
+Chrome, Edge, and other Chromium browsers must support loading unpacked Manifest V3 extensions. The offline Firefox ZIP is unsigned and only loads temporarily until Firefox restarts; install from the official browser store for daily use.
+
+[View full installation instructions](https://socialexport.app/en/guides/getting-started)
+
+</details>
+
+## Guides
+
+| Topic | Links |
+| :--- | :--- |
+| Install and first export | [Getting Started](https://socialexport.app/en/guides/getting-started) |
+| Connect Feishu, Notion, or Obsidian | [Feishu](https://socialexport.app/en/guides/feishu-setup) · [Notion](https://socialexport.app/en/guides/notion-setup) · [Obsidian](https://socialexport.app/en/guides/obsidian-setup) |
+| Analyze social data | [Export Comments](https://socialexport.app/en/guides/export-comments) · [Save Posts to Notion](https://socialexport.app/en/guides/save-posts-to-notion) · [Open CSV in Excel](https://socialexport.app/en/guides/open-csv-in-excel) |
+| Save articles & AI chats | [Save Web Page as Markdown](https://socialexport.app/en/guides/save-webpage-as-markdown) |
+| Updates & feedback | [Changelog](https://socialexport.app/en/changelog) · [Support](https://socialexport.app/en/support) |
+
+---
+
+<p align="center"><strong>Start with one post, one AI chat, or one article</strong><br><a href="https://socialexport.app/en/guides/getting-started">Install SocialExport and run your first export</a></p>
+
+<p align="center"><a href="https://socialexport.app/en">Website</a> · <a href="https://github.com/morsoli/social-media-export/releases/latest">Releases</a> · <a href="https://socialexport.app/en/privacy">Privacy Policy</a> · <a href="https://socialexport.app/en/terms">Terms of Service</a></p>
